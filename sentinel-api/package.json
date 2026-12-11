@@ -1,0 +1,37 @@
+{
+  "name": "solana-bootcamp-encode",
+  "version": "1.0.0",
+  "description": "My application is SentinelCheck API, an instant security auditing microservice for developers and AI agents. It offers password strength analysis and detects exposed sensitive data (such as private keys or email addresses) within text snippets before they are published or saved to logs, charging $0.001 USDC per query.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AliTalalEl-Abur/Solana-Bootcamp-Encode.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/AliTalalEl-Abur/Solana-Bootcamp-Encode/issues"
+  },
+  "homepage": "https://github.com/AliTalalEl-Abur/Solana-Bootcamp-Encode#readme",
+  "dependencies": {
+    "@solana/kit": "^8.6.0",
+    "@x402/core": "^2.34.0",
+    "@x402/express": "^2.34.0",
+    "@x402/fetch": "^2.34.0",
+    "@x402/paywall": "^2.34.0",
+    "@x402/svm": "^2.34.0",
+    "bs58": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15"
+  }
+}

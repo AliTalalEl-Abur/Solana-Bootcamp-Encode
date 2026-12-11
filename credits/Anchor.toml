@@ -1,0 +1,22 @@
+skip_local_validator = true
+
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+credits = "4kzaEjWqpKj5veiSY7weiMLSM4uzCCtnQzxfMvmyjeTj"
+
+[programs.devnet]
+credits = "4kzaEjWqpKj5veiSY7weiMLSM4uzCCtnQzxfMvmyjeTj"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/seller.json"
+
+[scripts]
+test = "cargo test"
+
+[hooks]

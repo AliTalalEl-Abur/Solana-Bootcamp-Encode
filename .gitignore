@@ -1,0 +1,5 @@
+# Local bootcamp secrets and dependencies. Do not commit private keys.
+sentinel-api/wallets/*.json
+sentinel-api/.env
+sentinel-api/node_modules/
+credits/target/
