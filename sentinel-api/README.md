@@ -18,7 +18,8 @@ My application is SentinelCheck API, an instant security auditing microservice f
 
 - **Seller address:** `7FbAfGfEQrBpqiAXFyL4v6HBqRugcHqswxwhYrJGZdSj`
 - **Buyer address:** `5TivcTeoKGQwyty72hUBAs7GcVUrndvKoDtJ9wy2hfte`
-- **Buyer balance:** 1 SOL on devnet (airdrop for network fees)
+- **Seller balance:** 0.434724869 SOL on devnet, after the credits upgrade and the Week 3 tests
+- **Buyer balance:** 0.049230525 SOL on devnet, after funding the seller deploy
 - **Buyer test USDC:** 19.999 USDC left after the $0.001 audit payment
 - **Seller test USDC:** 0.001 USDC received
 - **Audit payment:** https://explorer.solana.com/tx/fyyKrauGbiVbdfSbnWuEL62hJ9Topk7whEnWViXw4n52xMETNp6FSwnqS2mHbGteXagoTC2GXkrXf15RZyvWPvV?cluster=devnet
@@ -29,3 +30,13 @@ My application is SentinelCheck API, an instant security auditing microservice f
 
 - **Token:** Sentinel Loyalty Points (SNTL) - Token-2022 con extensiones Metadata y NonTransferable. Mint: `FX5hHYj6qUuYn8fVLvCscP8dHxPsoqrAbscebxWBRvma`.
 - **Mint Authority:** Mantenida en la wallet del servidor/administrador (Opción C) durante la fase de desarrollo en Devnet para recompensar el uso de la API. Antes de pasar a Mainnet, se transferirá a una cuenta multifirma (Multisig) o a una PDA del programa para garantizar que solo se emitan puntos mediante uso verificado. Wallet: `7FbAfGfEQrBpqiAXFyL4v6HBqRugcHqswxwhYrJGZdSj`.
+- **Explorer:** https://explorer.solana.com/address/FX5hHYj6qUuYn8fVLvCscP8dHxPsoqrAbscebxWBRvma?cluster=devnet
+- **Seller token account:** `9M1C7JxiWK7C7iWujW6UsqrJzJkVezCwGDs1sp481qTP` (100 SNTL, non-transferable)
+
+## Credits program
+
+- **Program:** `4kzaEjWqpKj5veiSY7weiMLSM4uzCCtnQzxfMvmyjeTj`
+- **Explorer:** https://explorer.solana.com/address/4kzaEjWqpKj5veiSY7weiMLSM4uzCCtnQzxfMvmyjeTj?cluster=devnet
+- **Upgrade with `buy_credits`:** https://explorer.solana.com/tx/3YZHLrWQquuv4a4HP24USdyu1DEnMifpQZfU9Eu33cRSYeoK56qeFUZeUZqwKhVigw8w9expRQBd6EAqLmV8tT9e?cluster=devnet
+- **Price:** 0.01 USDC per credit, paid to the seller by CPI in the same transaction that mints the credits
+- **On-chain payment check:** `verify.ts`

@@ -17,6 +17,6 @@ cluster = "localnet"
 wallet = "~/.config/solana/seller.json"
 
 [scripts]
-test = "cargo test"
+test = "npx ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
 
 [hooks]
