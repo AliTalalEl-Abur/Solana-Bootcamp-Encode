@@ -24,3 +24,8 @@ My application is SentinelCheck API, an instant security auditing microservice f
 - **Audit payment:** https://explorer.solana.com/tx/fyyKrauGbiVbdfSbnWuEL62hJ9Topk7whEnWViXw4n52xMETNp6FSwnqS2mHbGteXagoTC2GXkrXf15RZyvWPvV?cluster=devnet
 - **Devnet USDC mint:** `4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU`
 - **USDC transfer:** https://explorer.solana.com/tx/53aJe8fMQAooy8A4JsSDaVki6XCjngtaG6Dj9G8bgtYNgjRE8By4jw4nFdsUiKwebWY7D2Et9fx7iXufX3kiCsL3?cluster=devnet
+
+## Tokenomics & Mint Authority (Token-2022)
+
+- **Token:** Sentinel Loyalty Points (SNTL) - Token-2022 con extensiones Metadata y NonTransferable. Mint: `FX5hHYj6qUuYn8fVLvCscP8dHxPsoqrAbscebxWBRvma`.
+- **Mint Authority:** Mantenida en la wallet del servidor/administrador (Opción C) durante la fase de desarrollo en Devnet para recompensar el uso de la API. Antes de pasar a Mainnet, se transferirá a una cuenta multifirma (Multisig) o a una PDA del programa para garantizar que solo se emitan puntos mediante uso verificado. Wallet: `7FbAfGfEQrBpqiAXFyL4v6HBqRugcHqswxwhYrJGZdSj`.
